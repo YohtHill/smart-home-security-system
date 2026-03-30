@@ -1,0 +1,133 @@
+# Arduino IDE files
+*.elf
+*.hex
+*.eep
+*.bin
+*.lss
+*.sym
+*.map
+*.lst
+*.tmp
+*.d
+*.o
+*.su
+
+# Arduino build directories
+build-*/
+*.build/
+
+# IDE settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency directories
+node_modules/
+bower_components/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Documentation
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+
+# Large binary files
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Compiled source
+*.com
+*.class
+*.dll
+*.exe
+*.so
+*.dylib
+
+# System files
+desktop.ini
+
+# Project specific
+/firmware/
+/hardware/schematics/autosave/
+/images/raw/
+/data/raw/
+
+# Backup files
+*.backup
+*.backup.*
+
+# IDE specific
+.project
+.classpath
+.settings/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
